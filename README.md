@@ -1,28 +1,34 @@
 # Heidelberg, 1650
 
-**Stronghold Crusader: Definitive Edition** · 8 players · Size 600 · Skirmish
+**Stronghold Crusader: Definitive Edition** · Eight players · Size 600 · Skirmish
 
-Four lords face four more across the Neckar. The old bridge lies in pieces, but an army can still march between its piers. Beyond the ford, three breaches lead into the ruined palace courtyard.
+An imagined Heidelberg after a siege. The Neckar has washed away the middle of the Alte Brücke. Two ruined gate towers still guard the road into town, and the watch on the opposite bank can see the climb to the monastery.
 
-## Draft 03
+## Draft 04
 
-[Download the map](https://github.com/chris-kremer/heidelberg-1650/raw/refs/heads/main/Heidelberg%201650%20v3.map) · [Field map](draft-03/field-map.jpg) · [Castle close-up](draft-03/schlossruine.jpg) · [Quarry guide](draft-03/quarry-guide.jpg) · [Offline test results](draft-03/offline-checks.md)
+[Download the map](https://github.com/chris-kremer/heidelberg-1650/raw/refs/heads/main/Heidelberg%201650%20v4.map) · [Field map](draft-04/field-map.jpg) · [Altstadt and elevation](draft-04/altstadt.jpg) · [Heiligenberg route](draft-04/heiligenberg.jpg) · [Quarry guide](draft-04/quarry-guide.jpg) · [Test results](draft-04/offline-checks.md)
 
-![Draft 03 with orchard plots, mineral deposits and three river crossings](draft-03/field-map.jpg)
+![Heidelberg field map, with the three crossings and eight keeps](draft-04/field-map.jpg)
 
-- **Hills · 3, 4, 7, 8** — The pale green diamond marks your one 10×10 orchard plot. Sell iron and stone to buy food, or push into the valley for farmland.
-- **River plain · 1, 2, 5, 6** — Secure the western fields and the pitch pools on both banks. Watch the ford on the bend.
-- **Four against four** — Try 1–4 on the south bank against 5–8 on the north.
+### A walk through the ruins
 
-## The Schlossruine
+Start at the **Alte Brücke**. Four old piers mark the broad ford. Each bank has two stairways up to surviving wall walks. Two narrower fords offer flanking routes at the outer bends.
 
-The palace now has a broken round tower, a split powder tower and a lower garden terrace. The broad passage at the Alte Brücke leads through the old town. Smaller crossings at the two bends offer flanking routes.
+**South bank** — Follow Steingasse past the ruined Heiliggeistkirche. Turn east for the market well or west along Hauptstraße toward the Peterskirche, the Mitteltor and the old arsenal on the water. Burgweg climbs to the palace courtyard. Look for the two broken round towers and the remains of the garden beyond the Pulverturm.
 
-![Illustrated view of the bridge piers, terrace and ruined castle](draft-03/schlossruine.jpg)
+**North bank** — Climb the Schlangenweg above the bridge defenses. The Philosophenweg runs along the middle terrace. Turn west and take the forest trail past St. Stephan to the Michaelskloster. The route guide traces the climb on the saved movement grid.
+
+![Plan of the Altstadt, Schloss and waterfront with a terrain comparison](draft-04/altstadt.jpg)
+
+### Playing the valley
+
+- **Hill keeps 3, 4, 7 and 8** each get one orchard plot. Sell iron and stone for bread or capture farmland below.
+- **Plain keeps 1, 2, 5 and 6** have the broad fields and better access to riverside pitch.
+- For a bank-against-bank match, try keeps 1–4 against 5–8. The hill keeps and several deposits moved since Draft 03.
 
 ## Install and play
 
-1. Download `Heidelberg 1650 v3.map`. If GitHub opens the file page, choose **Download raw file**.
+1. Download `Heidelberg 1650 v4.map`. If GitHub opens the file page, choose **Download raw file**.
 2. On the Windows computer running the game, paste this path into File Explorer and copy the map there.
 
    ```text
@@ -31,7 +37,19 @@ The palace now has a broken round tower, a split powder tower and a lower garden
 
 3. Open and save the draft once in the game's Map Editor so it can refresh terrain and navigation data. Select the saved map for a skirmish.
 
-**Test status** — The draft passed offline file, placement and routing checks. It has yet to be tested in the game. The illustrations are drawn from map data and use their own artwork.
+**Test status** — The file passed offline checks. The game has yet to confirm live rendering, AI behavior and economy. The guides are original map illustrations. The map uses the game’s own artwork when loaded.
+
+### Design references
+
+The setting is alternate history. Street widths, the scale of the valley and the dates of the damage are adapted for play. The riverfront draws on [Merian’s Heidelberg panorama](https://commons.wikimedia.org/wiki/File:Heidelbergum1620.jpg), [the bridge and waterfront account](https://haidelberg.de/docs/ludwig-merz-heidelberg-stadt-am-fluss) and [the historical street plans](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24828/file/BLB_Mumm_Heidelberg-Skizze_Domenico_Martinelli.pdf#page=3). The [Hortus Palatinus](https://www.schloss-heidelberg.de/erlebnis-schloss-garten/schloss-garten/garten/hortus-palatinus/) and [Heiligenberg site plan](https://www.verein-keltenwelten.de/wp-content/uploads/2022/02/Der-Keltenweg.pdf#page=5) informed the terraces and northern ruins.
+
+The [Stronghold Crusader DE map format project](https://github.com/giulianowurster/stronghold-crusader-de-map-format/tree/main/map_builder) provided the native ruin, wall, terrain and vegetation format references.
+
+## Draft 03
+
+[Download the map](https://github.com/chris-kremer/heidelberg-1650/raw/refs/heads/main/Heidelberg%201650%20v3.map) · [Field map](draft-03/field-map.jpg) · [Castle close-up](draft-03/schlossruine.jpg) · [Quarry guide](draft-03/quarry-guide.jpg) · [Offline test results](draft-03/offline-checks.md)
+
+The previous draft has a smaller palace, a sparser Altstadt and lower ridges.
 
 ## Draft 02
 
