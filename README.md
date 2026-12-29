@@ -2,7 +2,42 @@
 
 **Stronghold Crusader: Definitive Edition** · Eight players · Size 600 · Skirmish
 
-An imagined Heidelberg after a siege. The Neckar has washed away the middle of the Alte Brücke. Two ruined gate towers still guard the road into town, and the watch on the opposite bank can see the climb to the monastery.
+## Draft 07 · Das Schloss
+
+[Download the map](https://github.com/chris-kremer/heidelberg-1650/raw/refs/heads/main/Heidelberg%201650%20v7.map) · [Field map](draft-07/field-map.jpg) · [Schloss plan](draft-07/schloss.jpg) · [Hunting and timber](draft-07/hunting.jpg) · [Quarry guide](draft-07/quarry-guide.jpg) · [Offline checks](draft-07/offline-checks.md)
+
+The Altstadt is intact again. From the Alte Brücke, turn into the lane beside the Heiliggeistkirche. Cross the Hauptstraße and climb the Burgweg. In the Schlosshof, take the narrow passage between the chapel and the Friedrichsbau for the terrace over the Neckar. The eastern path loops past the broken powder tower, the grotto and the gardens to the south gate.
+
+![The 20 landmarks of the Schloss and the routes between them](draft-07/schloss.jpg)
+
+The palace takes its shape from the [official visitor plan](https://www.schloss-heidelberg.de/fileadmin/Broschueren/Abrissplaene/ssg_schloss-heidelberg_kunstfuehrer-lageplan.pdf). The [Friedrichsbau](https://www.schloss-heidelberg.de/erlebnis-schloss-garten/schloss-garten/gebaeude/friedrichsbau) has a roof. The [Ottheinrichsbau](https://www.schloss-heidelberg.de/erlebnis-schloss-garten/schloss-garten/gebaeude/ottheinrichsbau/) keeps its exposed shell, and the fallen half of the Krautturm lies beside the tower. The game supplies the building artwork. These are scaled approximations made of neutral scenery. The decorative buildings take no workers and produce no goods.
+
+### Where to start
+
+- **For deer**, look southwest of Keep 1 in the opening toward Keep 2. A second herd starts between 5 and 6. The other two start just north of the Michaelskloster and on the ridge between 3 and 4. The [hunting guide](draft-07/hunting.jpg) marks all four clearings. Check early because the herds can move.
+- **For timber**, follow the crest paths from 3, 4, 7 or 8. Each of these four keeps has three tested logging sites. Each also has one orchard-sized plot, plus access to stone and iron. Plan to trade for food.
+- **For farming**, try Bergheim, Kirchheim, Handschuhsheim or Neuenheim. Each lowland starting seam has room for a tested quarry layout. Iron is in the hills. The six pitch pools remain on the plain.
+
+![Keep positions, the four river crossings, resources and herd locations](draft-07/field-map.jpg)
+
+## Install and play
+
+1. Download `Heidelberg 1650 v7.map`. If you have the ZIP, extract it first.
+2. On the Windows computer running the game, paste the following path into File Explorer and copy the map there.
+
+   ```text
+   %USERPROFILE%\AppData\LocalLow\Firefly Studios\Stronghold Crusader Definitive Edition\Maps
+   ```
+
+3. Select **Heidelberg 1650 v7** for a skirmish. If it needs a refresh, open a copy in the Definitive Edition Map Editor and save that copy under a different name. Keep the original file for comparison.
+
+**Test status** · The exported map passed [offline checks](draft-07/offline-checks.md). The diagrams use the map data and cartographic symbols. Live rendering, deer visibility, hunting, hauling and AI behavior still need a game session.
+
+### Design references
+
+The setting is alternate history. Street widths, the scale of the valley and the combination of present-day and historical landmarks are adapted for play. The riverfront draws on [Merian’s Heidelberg panorama](https://commons.wikimedia.org/wiki/File:Heidelbergum1620.jpg), [the bridge and waterfront account](https://haidelberg.de/docs/ludwig-merz-heidelberg-stadt-am-fluss) and [the historical street plans](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24828/file/BLB_Mumm_Heidelberg-Skizze_Domenico_Martinelli.pdf#page=3). The [Hortus Palatinus](https://www.schloss-heidelberg.de/erlebnis-schloss-garten/schloss-garten/garten/hortus-palatinus/) and [Heiligenberg site plan](https://www.verein-keltenwelten.de/wp-content/uploads/2022/02/Der-Keltenweg.pdf#page=5) informed the terraces and northern ruins.
+
+The [Stronghold Crusader DE map format project](https://github.com/giulianowurster/stronghold-crusader-de-map-format/tree/main/map_builder) provided the native ruin, wall, terrain, herd and vegetation format references.
 
 ## Draft 06 · Mühlinsel
 
@@ -12,11 +47,11 @@ An imagined Heidelberg after a siege. The Neckar has washed away the middle of t
 
 ![An illustrated view of the Altstadt between the river and Schloss](draft-06/screenshots/01-neckartal.jpg)
 
-**Screenshots from the offline viewer** · The tour draws on the saved map’s elevation, terrain, tree positions and building placements. Original miniature models stand in for the game’s artwork. The terrain scale and architecture are illustrative. No live game capture was available.
+**Draft 06 illustrated mock-ups** · The tour draws on the saved map’s elevation, terrain, tree positions and building placements. Original miniature models stand in for the game’s artwork. The terrain scale and architecture are illustrative. No live game capture was available.
 
 [Neckartal](draft-06/screenshots/01-neckartal.jpg) · [Mühlinsel](draft-06/screenshots/02-muehlinsel.jpg) · [Alte Brücke](draft-06/screenshots/03-alte-bruecke.jpg) · [Kornmarkt](draft-06/screenshots/04-kornmarkt.jpg) · [Schlossruine](draft-06/screenshots/05-schloss.jpg) · [Rebenschanze](draft-06/screenshots/06-rebenschanze.jpg) · [Michaelskloster](draft-06/screenshots/07-michaelskloster.jpg)
 
-### Three routes worth trying
+### Three routes in Draft 06
 
 - **Take the island.** The Speyerer Furt now crosses two channels. From the north, wade to the broken tower, turn toward the mill and cross again to the west gate. The offset landings make the middle of the island a place to intercept a column.
 - **Race for the high ground.** The Rebenschanze above the north bank and the Schlosswache on the palace terrace each have a stair and a 22-tile wall walk. The vineyard rows below the Philosophenweg are strips of scrub and shrubs, crossed by two winding paths. They add no farm plots.
@@ -32,25 +67,6 @@ An imagined Heidelberg after a siege. The Neckar has washed away the middle of t
 - **For a north–south match**, try 1–4 against 5–8. The Alte Brücke is still the broadest crossing. Keep an eye on the mill island at the west gate, especially if you start at 1 or 6.
 
 ![Four crossings, four deer herds and eight keeps in the Neckar valley](draft-06/field-map.jpg)
-
-## Install and play
-
-1. Download `Heidelberg 1650 v6.map`. If GitHub opens the file page, choose **Download raw file**.
-2. On the Windows computer running the game, paste this path into File Explorer and copy the map there.
-
-   ```text
-   %USERPROFILE%\AppData\LocalLow\Firefly Studios\Stronghold Crusader Definitive Edition\Maps
-   ```
-
-3. Open and save the draft once in the game's Map Editor so it can refresh terrain and navigation data. Select the saved map for a skirmish.
-
-**Test status** — The exported map passed [offline checks](draft-06/offline-checks.md). Live troop movement, AI decisions, hunting and rendering still need a game session. The guide marks suggested building sites. You choose where to build.
-
-### Design references
-
-The setting is alternate history. Street widths, the scale of the valley and the dates of the damage are adapted for play. The riverfront draws on [Merian’s Heidelberg panorama](https://commons.wikimedia.org/wiki/File:Heidelbergum1620.jpg), [the bridge and waterfront account](https://haidelberg.de/docs/ludwig-merz-heidelberg-stadt-am-fluss) and [the historical street plans](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24828/file/BLB_Mumm_Heidelberg-Skizze_Domenico_Martinelli.pdf#page=3). The [Hortus Palatinus](https://www.schloss-heidelberg.de/erlebnis-schloss-garten/schloss-garten/garten/hortus-palatinus/) and [Heiligenberg site plan](https://www.verein-keltenwelten.de/wp-content/uploads/2022/02/Der-Keltenweg.pdf#page=5) informed the terraces and northern ruins.
-
-The [Stronghold Crusader DE map format project](https://github.com/giulianowurster/stronghold-crusader-de-map-format/tree/main/map_builder) provided the native ruin, wall, terrain, herd and vegetation format references.
 
 ## Draft 05
 
@@ -81,5 +97,3 @@ The previous draft has larger mountain meadows, wider flanking fords and a small
 The hills use [Mapzen elevation data](https://www.mapzen.com/blog/terrain-tile-service/) from tile N49E008, adapted for castle sites, quarries and river crossings. [European terrain sources](https://github.com/tilezen/joerd/blob/master/docs/data-sources.md) include EU-DEM, produced using Copernicus data and information funded by the European Union.
 
 Map export and offline checks used the [SHC DE Map Editor](https://github.com/rustamNSU/shcde-map-editor/tree/4b42bdaf9e0b6dc13637c1a36eae70a7002be8aa). See the [map folder guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3537831731) for the Windows location.
-
-The alternate-history ruin borrows its landmarks from [Heidelberg Palace’s site plan](https://www.schloss-heidelberg.de/fileadmin/Broschueren/Abrissplaene/ssg_schloss-heidelberg_kunstfuehrer-lageplan.pdf). The layout and scale are adapted for the skirmish.
